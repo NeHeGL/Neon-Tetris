@@ -1,0 +1,50 @@
+# Neon Tetris
+
+A single-file Python/pygame implementation of Tetris, with a modern neon "cyberpunk" visual theme.
+
+This project is an example of what can be created with good AI prompting — it was not hand-written, and isn't presented as original human-authored work.
+
+<p align="center">
+  <img src="app_image.jpg" alt="Neon Tetris screenshot" width="100%">
+</p>
+
+## Features
+
+- Standard 7-piece set with SRS-style rotation
+- Soft drop and hard drop
+- Hold piece
+- Pause and restart
+- High score tracking (`highscore.txt`)
+
+## Controls
+
+| Action              | Keys                  |
+|---------------------|-----------------------|
+| Move left/right     | Left/Right or A/D     |
+| Soft drop           | Down or S             |
+| Rotate              | Up/W or Z             |
+| Hard drop           | Space                 |
+| Hold piece          | C or Left Shift       |
+| Pause               | P or Esc              |
+| Restart (game over) | R                     |
+| Quit                | Q                     |
+
+## Running the Game
+
+**Windows:** Double-click `start_app.bat` — it creates a local `.venv` and installs dependencies from `requirements.txt`, then launches the game. If `.venv` isn't set up yet, `start_app.bat` automatically triggers `install.bat` first; you can also run `install.bat` directly ahead of time if you just want dependencies installed without launching the game.
+
+**Manual install (any platform):**
+```bash
+pip install -r requirements.txt
+python tetris.py
+```
+
+## Project Structure
+
+| File               | Description                                            |
+|--------------------|--------------------------------------------------------|
+| `tetris.py`        | Entire game — rendering, input, and logic              |
+| `start_app.bat`    | Windows launcher (auto-installs into .venv if missing) |
+| `install.bat`      | Creates .venv and installs requirements.txt            |
+| `requirements.txt` | Dependencies (pygame-ce)                               |
+| `highscore.txt`    | Saved high score                                       |
