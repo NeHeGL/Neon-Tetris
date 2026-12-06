@@ -54,3 +54,9 @@ python tetris.py
 Run **`build.bat`** (double-click it, or run it from a command prompt in this folder). It needs Python 3.11 or newer on the PATH; it sets up a local `.venv`, installs the requirements and PyInstaller, and builds `dist\Neon Tetris.exe`.
 
 Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `Neon-Tetris-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
+
+## License
+
+Licensed under the **GNU General Public License v3.0** (GPL-3.0). Free to use and change; if you share a modified version, you must share its source under the same license. See [LICENSE](LICENSE).
+
+© 2026 Jeff Molofee
