@@ -8,6 +8,14 @@ This project is an example of what can be created with good AI prompting — it 
   <img src="app_image.jpg" alt="Neon Tetris screenshot" width="100%">
 </p>
 
+## What's New
+
+### v2.0.0
+
+- **Added:** build scripts for Linux (`build_linux.sh`) and macOS (`build_mac.sh`). Windows is tested most; macOS is untested. The download is for Windows.
+- The Windows build script is now `build_windows.bat` (was `build.bat`).
+- No changes to the program itself on Windows.
+
 ## Features
 
 - Standard 7-piece set with SRS-style rotation
