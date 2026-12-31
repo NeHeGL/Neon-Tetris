@@ -1,5 +1,7 @@
 # Neon Tetris
 
+**Runs on Windows, Linux and macOS.** The release download is for Windows; on Linux and macOS, build from source with `build_linux.sh` or `build_mac.sh`. macOS is untested.
+
 A single-file Python/pygame implementation of Tetris, with a modern neon "cyberpunk" visual theme.
 
 This project is an example of what can be created with good AI prompting — it was not hand-written, and isn't presented as original human-authored work.
