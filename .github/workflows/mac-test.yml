@@ -62,3 +62,17 @@ jobs:
           tail -30 out.txt
           [ "$KIND" != web ] || curl -sf -o /dev/null http://localhost:8797 || echo "note: page not reachable"
           [ $ok = 1 ]
+      - name: Package
+        env:
+          PROGRAM: ${{ matrix.program }}
+          REPO: ${{ matrix.repo }}
+        run: |
+          mkdir pkg
+          cp "$PROGRAM" README.md app_image.jpg pkg/
+          if [ -f LICENSE ]; then cp LICENSE pkg/; fi
+          tar -czf "$REPO-mac.tar.gz" -C pkg .
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.repo }}
+          path: ${{ matrix.repo }}-mac.tar.gz
+          retention-days: 2
