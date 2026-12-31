@@ -2,6 +2,15 @@
 
 **Runs on Windows, Linux and macOS.** The release download is for Windows; on Linux and macOS, build from source with `build_linux.sh` or `build_mac.sh`. macOS is untested.
 
+## Easy setup (from the source code)
+
+Download the source (**Code**, then **Download ZIP**) and unzip it. Then:
+
+- **Windows:** double-click `setup.bat`.
+- **Linux and macOS:** run `sh setup.sh`.
+
+A small window offers **Start app**, **Build single program**, **Add shortcuts** and **Install / repair**. It installs what is needed, and asks before installing Python or other tools.
+
 A single-file Python/pygame implementation of Tetris, with a modern neon "cyberpunk" visual theme.
 
 This project is an example of what can be created with good AI prompting — it was not hand-written, and isn't presented as original human-authored work.
@@ -41,7 +50,7 @@ This project is an example of what can be created with good AI prompting — it 
 
 ## Running the Game
 
-**Windows:** Double-click `start_app.bat` — it creates a local `.venv` and installs dependencies from `requirements.txt`, then launches the game. If `.venv` isn't set up yet, `start_app.bat` automatically triggers `install.bat` first; you can also run `install.bat` directly ahead of time if you just want dependencies installed without launching the game.
+**Windows:** double-click `setup.bat` and press **Start app**. **Linux and macOS:** `sh setup.sh`.
 
 **Manual install (any platform):**
 ```bash
@@ -54,8 +63,7 @@ python tetris.py
 | File               | Description                                            |
 |--------------------|--------------------------------------------------------|
 | `tetris.py`        | Entire game — rendering, input, and logic              |
-| `start_app.bat`    | Windows launcher (auto-installs into .venv if missing) |
-| `install.bat`      | Creates .venv and installs requirements.txt            |
+| `setup.bat` / `setup.sh` | Setup menu: install, start, build, shortcuts |
 | `requirements.txt` | Dependencies (pygame-ce)                               |
 | `highscore.txt`    | Saved high score                                       |
 
