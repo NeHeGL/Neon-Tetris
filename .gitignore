@@ -16,3 +16,6 @@ build/
 
 # Saved high score (runtime-generated)
 highscore.txt
+.venv-unix/
+# the one build recipe used on every system
+!Neon Tetris.spec
