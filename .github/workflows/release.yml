@@ -33,7 +33,7 @@ env:
   APP_FILES: 'dist\Neon Tetris.exe'
 
 jobs:
-  win-release:
+  windows-release:
     if: ${{ !inputs.mac_only && !inputs.linux_only }}
     runs-on: windows-latest
     steps:
@@ -91,8 +91,8 @@ jobs:
 
   # A Mac download for the same release: built and briefly started on GitHub's Mac, not tried on a real one.
   mac-release:
-    needs: win-release
-    if: ${{ always() && !inputs.linux_only && (inputs.mac_only || needs.win-release.result == 'success') }}
+    needs: windows-release
+    if: ${{ always() && !inputs.linux_only && (inputs.mac_only || needs.windows-release.result == 'success') }}
     runs-on: macos-latest
     timeout-minutes: 30
     permissions:
@@ -151,9 +151,9 @@ jobs:
 
   # A Linux download for the same release, built on an older Ubuntu so it also runs on newer ones.
   # It runs after the Mac job, so the two never edit the release notes at the same time.
-  linux-release:
-    needs: [win-release, mac-release]
-    if: ${{ always() && !inputs.mac_only && (inputs.linux_only || needs.win-release.result == 'success') }}
+  ubuntu-release:
+    needs: [windows-release, mac-release]
+    if: ${{ always() && !inputs.mac_only && (inputs.linux_only || needs.windows-release.result == 'success') }}
     runs-on: ubuntu-22.04
     timeout-minutes: 30
     permissions:
